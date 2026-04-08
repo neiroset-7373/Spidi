@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spidi Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Spidi Clicker</h1>
+        <div class="score">Очки: <span id="score">0</span></div>
+        <div class="spider" id="spider">
+            <img src="Spidi_photo/75f07dbf-2169-4ecc-9043-21f94ebe4ed1.png" alt="Spidi">
+            <div class="click-effect" id="click-effect"></div>
+        </div>
+        
+        <div class="upgrades-container" id="upgrades-container">
+            <div class="upgrade-item" data-upgrade="clickPower">
+                <span class="upgrade-name">Усиление клика</span>
+                <span class="upgrade-desc">+1 к клику за нажатие</span>
+                <button class="buy-btn" data-cost="10">Купить за <span>10</span> очков</button>
+                <span class="upgrade-level">Уровень: <span class="level">0</span></span>
+            </div>
+            
+            <div class="upgrade-item" data-upgrade="autoClicker">
+                <span class="upgrade-name">Автокликер</span>
+                <span class="upgrade-desc">+1 очко в секунду</span>
+                <button class="buy-btn" data-cost="50">Купить за <span>50</span> очков</button>
+                <span class="upgrade-level">Уровень: <span class="level">0</span></span>
+            </div>
+
+            <div class="upgrade-item" data-upgrade="critChance">
+                <span class="upgrade-name">Критический шанс</span>
+                <span class="upgrade-desc">5% шанс удвоить клик</span>
+                <button class="buy-btn" data-cost="100">Купить за <span>100</span> очков</button>
+                <span class="upgrade-level">Уровень: <span class="level">0</span></span>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div>Всего кликов: <span id="total-clicks">0</span></div>
+            <div>Пассивный доход: <span id="passive-income">0</span>/сек</div>
+        </div>
+
+        <div class="controls">
+            <button id="reset">Сбросить</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        Spidi Clicker © Wintozo Corporation
+    </div>
+
+    <audio id="click-sound" src="Music/XKJXWJ4jVXL8X30vvA8m-H-7WqoFnEAg.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

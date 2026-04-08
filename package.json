@@ -1,0 +1,21 @@
+{
+  "name": "spidi-clicker",
+  "version": "0.1.0",
+  "description": "Clicker game with Spidi",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "clicker",
+    "game"
+  ],
+  "author": "Wintozo Corporation",
+  "license": "MIT"
+}
