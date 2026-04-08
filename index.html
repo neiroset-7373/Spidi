@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spidi Clicker</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
     <div class="game-container">
         <h1>Spidi Clicker</h1>
         <div class="score">Очки: <span id="score">0</span></div>
+
         <div class="spider" id="spider">
-            <img src="Spidi_photo/75f07dbf-2169-4ecc-9043-21f94ebe4ed1.png" alt="Spidi">
+            <img src="/Spidi_photo/75f07dbf-2169-4ecc-9043-21f94ebe4ed1.png" alt="Spidi">
             <div class="click-effect" id="click-effect"></div>
         </div>
         
@@ -52,7 +53,9 @@
         Spidi Clicker © Wintozo Corporation
     </div>
 
-    <audio id="click-sound" src="Music/XKJXWJ4jVXL8X30vvA8m-H-7WqoFnEAg.mp3" preload="auto"></audio>
-    <script src="script.js"></script>
+    <audio id="click-sound" src="/Music/XKJXWJ4jVXL8X30vvA8m-H-7WqoFnEAg.mp3" preload="auto"></audio>
+
+    <!-- ВОТ ЭТО САМОЕ ВАЖНОЕ -->
+    <script type="module" src="/script.js"></script>
 </body>
 </html>
